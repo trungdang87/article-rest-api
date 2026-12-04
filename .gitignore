@@ -1,0 +1,15 @@
+# Maven
+target/
+
+# H2 database
+data/
+*.mv.db
+*.trace.db
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# macOS
+.DS_Store
